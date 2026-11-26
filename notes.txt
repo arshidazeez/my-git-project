@@ -1,0 +1,6 @@
+I am learning:
+1. Git
+2. GitHub
+3. Gitea
+4. Linux
+5. SSH
