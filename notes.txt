@@ -4,3 +4,4 @@ I am learning:
 3. Gitea
 4. Linux
 5. SSH
+Learning Devops through practical projects.
