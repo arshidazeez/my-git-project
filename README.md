@@ -1,7 +1,3 @@
-Here's the revised README with only one main `#` heading, bold subheadings, no numbered step headings, and descriptive section titles followed by the relevant commands.
-
-Writing
-
 # My Git Project
 
 This is my first Git and DevOps mini project.
