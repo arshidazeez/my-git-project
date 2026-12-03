@@ -1,7 +1,5 @@
 # Self-Hosted Git
 
-This is my first Git and DevOps mini project.
-
 ## Project Overview
 
 This beginner-friendly Git and DevOps project demonstrates how to create a local Git repository on Windows and push the same project to GitHub and a self-hosted Gitea server running on Ubuntu.
@@ -22,6 +20,7 @@ This beginner-friendly Git and DevOps project demonstrates how to create a local
 Self-Hosted-Git/
 │
 ├── README.md
+├── installation.md
 ├── index.html
 └── notes.txt
 ```
@@ -69,7 +68,7 @@ ssh -T git@github.com
 ## Connect the Local Repository to GitHub
 
 ```bash
-git remote add origin git@github.com:YOUR-USERNAME/self-hosted-git.git
+git remote add origin git@github.com:arshidazeez/self-hosted-git.git
 ```
 
 ## Push the Project to GitHub
